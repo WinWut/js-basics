@@ -2,10 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <title>JS Basics</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Sensor Dashboard</title>
   </head>
   <body>
-    <h1>Open the Cdonsole (F12)</h1>
-    <script src="js3.js"></script>
+    <h1 id="title">Sensor Dashboard</h1>
+    <button id="toggle-btn">Show only EC</button>
+    <ul id="list"></ul>
+    <p id="count"></p>
+    <form id="add-form">
+      <select id="sensor-input">
+        <option value="EC">EC</option>
+        <option value="Temperature">Temperature</option>
+        <option value="Humidity">Humidity</option>
+      </select>
+      <input id="value-input" type="number" placeholder="Value">
+      <button type="submit">Add</button>
+    </form>
+    <p id="message"></p>
+
+    <script src="js4.js"></script>
   </body>
 </html>
